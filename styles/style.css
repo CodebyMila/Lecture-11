@@ -53,27 +53,69 @@ body {
 
 .hero-body {
   display: flex;
-  gap: 80px;
-  margin-top: 40px;
-  margin-left: 144px;
-  align-items: flex-start;
+  justify-content: space-between;
+  gap: 30px;
+  margin-top: 253px;
+  padding-left: 144px;
+  padding-right: 144px;
+  box-sizing: border-box;
 }
 
 .description-box {
-  width: 756px;
-  height: 298px;
+  flex: 1;
+  min-width: 400px;
+  max-width: 756px;
   border: 2px solid var(--light);
   background: var(--light);
-  padding: 23px;
+  padding: 20px;
   position: relative;
 }
+
 .description-label {
   position: absolute;
-  top: 23px;
-  left: 21px;
+  top: 20px;
+  left: 20px;
   font-weight: 700;
   font-size: 14px;
   color: var(--muted);
+}
+
+.description-text {
+  width: 100%;
+  height: 228px;
+  margin-top: 40px;
+  border: 0;
+  background: transparent;
+  resize: none;
+  font-size: 16px;
+  outline: none;
+  font-family: "Helvetica", Arial, sans-serif;
+  box-sizing: border-box;
+}
+
+.reg-form {
+  flex: 1;
+  min-width: 350px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.description-text {
+  width: 100%;
+  height: 230px;
+  border: 0;
+  background: transparent;
+  resize: none;
+  font-size: 16px;
+  font-family: "Helvetica", Arial, sans-serif;
+  padding: 0;
+  margin: 0;
+  line-height: 1.4;
+  outline: none;
+  display: block;
+  box-sizing: border-box;
+  vertical-align: top;
 }
 
 .contact-form {
